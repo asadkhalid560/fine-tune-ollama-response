@@ -1,0 +1,7 @@
+__pycache__/
+.env*
+results/
+eval.py
+test_cases.py
+data/test_unseen.jsonl
+*.gguf
